@@ -1,16 +1,16 @@
 # 土耳其区 Apple ID 怎么获取｜土耳其语界面与外区应用下载指南
 
-[土耳其区 Apple ID 获取与使用指南：土区是全球知名的低价区，应用与订阅价格明显低于美区，常被用来订阅流媒体与购买付费应用。本仓库说明土区账号的真实成本、风控严格程度、以及哪些场景适合用土区、哪些不适合。](https://gg.tangping.icu/categories/TR)
+[土耳其区 Apple ID 获取与使用指南：土区是全球知名的低价区，应用与订阅价格明显低于美区，常被用来订阅流媒体与购买付费应用。本仓库说明土区账号的真实成本、风控严格程度、以及哪些场景适合用土区、哪些不适合。](https://nbid666.com/categories/TR)
 
 
 <p align="center"><b>👇 三个都是按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://gg.tangping.icu/categories/TR" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
+  <a href="https://nbid666.com/categories/TR" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
   <br><br>
   <a href="https://id.tangping.icu/" title="免费共享取号，密码定期轮换，失效自动重置"><img src="assets/btn_free.png" alt="免费共享 · 立即取号" height="68"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/products" title="美港台日韩土加菲全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
+  <a href="https://nbid666.com/products" title="美港台日韩土加菲全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
 </p>
 
 > 最近更新：2026-12-21
@@ -80,8 +80,8 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 | 渠道 | 地址 | 说明 |
 |---|---|---|
-| **土耳其区独享老号** | [土耳其区现货](https://gg.tangping.icu/categories/TR) | 带密保、可转区、自动发货 |
-| **各区老号总览** | [全部商品](https://gg.tangping.icu/products) | 美/港/台/日/韩/土/加/菲同店可选 |
+| **土耳其区独享老号** | [土耳其区现货](https://nbid666.com/categories/TR) | 带密保、可转区、自动发货 |
+| **各区老号总览** | [全部商品](https://nbid666.com/products) | 美/港/台/日/韩/土/加/菲同店可选 |
 | **免费共享取号** | [实时取号页](https://id.tangping.icu/) | 密码按需获取，失效自动重置 |
 
 本仓库不提供具体账号密码——密码定期轮换，写了也会失效。
@@ -106,7 +106,7 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 ## 相关资源
 
-- [各区 Apple ID 怎么选（八大区域用途对比）](https://gg.tangping.icu/blog/apple-id-region-guide)
+- [各区 Apple ID 怎么选（八大区域用途对比）](https://nbid666.com/blog/apple-id-region-guide)
 
 ---
 
